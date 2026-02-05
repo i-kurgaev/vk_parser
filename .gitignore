@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# dotenv
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# JSON
+token.json
+codes_json.json
+!token.json.example
+!codes_json.json.example
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "refresh_token": "",
+  "access_token": "",
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "user_id": ,
+  "state": "random_state_20260205224455",
+  "scope": "vkid.personal_info"
+}
